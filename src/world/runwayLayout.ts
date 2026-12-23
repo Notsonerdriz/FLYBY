@@ -11,6 +11,7 @@
 
 export const RUNWAY_LENGTH_METERS = 1500;
 export const RUNWAY_WIDTH_METERS = 45;
+export const RUNWAY_SURFACE_HEIGHT = 0.02;
 
 export interface MarkingRect {
   x: number;

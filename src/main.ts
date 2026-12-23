@@ -10,6 +10,16 @@ if (!container) {
 try {
   const app = new App(container);
   app.start();
+
+  window.addEventListener(
+    'pagehide',
+    () => app.dispose(),
+    { once: true },
+  );
+
+  if (import.meta.hot) {
+    import.meta.hot.dispose(() => app.dispose());
+  }
 } catch (error) {
   container.textContent =
     'FLYBY could not start. WebGL may be unavailable in this browser.';

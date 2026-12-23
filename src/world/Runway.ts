@@ -3,10 +3,11 @@ import * as THREE from 'three';
 import {
   RUNWAY_LENGTH_METERS,
   RUNWAY_WIDTH_METERS,
+  RUNWAY_SURFACE_HEIGHT,
   computeRunwayMarkings,
 } from './runwayLayout';
 
-const ASPHALT_HEIGHT = 0.02;
+const ASPHALT_HEIGHT = RUNWAY_SURFACE_HEIGHT;
 const MARKING_HEIGHT = 0.04;
 const NUMBER_HEIGHT = 0.05;
 
